@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Project Specific: keep sectrets and data out of Github
+.env
+data/
+.venv/
+
